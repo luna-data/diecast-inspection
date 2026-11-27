@@ -2,7 +2,7 @@
 
 **Segment-Level Decomposition of Inspection Gains Across Die-Casting Defect Prediction Models Including TabPFN**
 
-빅데이터 시각화 PBL Team 01 · 덕성여자대학교 데이터사이언스학과
+빅데이터 시각화 PBL Team 03 · 덕성여자대학교 데이터사이언스학과
 
 2026 한국디지털산업학회 추계학술대회 발표 논문의 분석 코드와 결과를 담은 저장소입니다.
 
