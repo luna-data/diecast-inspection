@@ -1,12 +1,17 @@
 # 데이터 출처와 입력 방법
 
-- 출처는 KAMP 인공지능 중소벤처 제조 플랫폼의 주조 품질보증 AI 데이터셋임.
-- 안내 자료는 https://www.kamp-ai.kr/mnt/dataset/97567180.pdf 에서 확인함.
-- 원본 CSV를 data/raw/DieCasting_Quality_Raw_Data.csv에 배치함.
-- 원본 7,535행에서 연속 중복 2,918행을 제거한 분석 단위는 4,617샷임.
-- 두 캐비티 중 하나라도 불량 열 값이 양수이면 불량 샷으로 정의함.
-- 공정·환경 변수 20개와 제품 종류 1개를 입력으로 사용함.
-- 행 순서를 생산 순서로 가정하고 샷 번호 감소 또는 제품 종류 변경으로 구간을 추정함.
-- 20샷 미만 조각은 앞 구간에 병합함.
-- 전처리 파일과 샷 단위 예측 결과는 outputs/에 생성함.
-- 원본 데이터의 공개 배포 여부는 데이터 제공처의 이용조건에 따라 확인함.
+## 데이터 출처
+
+- 주 데이터는 KAMP 주조 품질보증 AI 데이터셋임.
+- [KAMP 포털](https://www.kamp-ai.kr)에서 회원가입·로그인 후 ‘주조 품질보증’을 검색하여 내려받음.
+- 데이터 구성과 분석 절차는 [분석실습 가이드북](https://www.kamp-ai.kr/mnt/dataset/97567180.pdf)에서 확인함.
+- 동일 데이터의 공개 분석 사례는 [참고용 GitHub](https://github.com/JoshuaKim757/defect-prediction-die-casting)에서 확인 가능함.
+- 원본 데이터의 공개·재배포 여부는 제공처의 이용조건에 따라 확인함.
+
+## 입력 방법
+
+- 원본 CSV를 `data/raw/DieCasting_Quality_Raw_Data.csv`에 배치함.
+- 저장소 최상위 폴더에서 다음 명령으로 전처리를 실행함.
+
+```bash
+python code/src/preprocess.py
