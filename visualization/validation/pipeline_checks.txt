@@ -1,0 +1,11 @@
+CPU 실제 데이터 실행 점검
+
+preprocess.py | 통과 | 0.6초
+make_splits.py | 통과 | 5.2초
+s5_scores.py | 통과 | 29.3초
+s6_select.py | 통과 | 69.6초
+s7_metrics.py | 통과 | 11.7초
+s5b_naive_compare.py | 통과 | 78.2초
+s8_sensitivity.py | 통과 | 486.7초
+s9_figures.py | 통과 | 3.8초
+s10_stats.py | 통과 | 2.6초

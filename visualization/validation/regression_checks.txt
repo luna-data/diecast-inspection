@@ -1,0 +1,11 @@
+test_checkpoint_requires_all_expected_shots_and_labels (test_inspection.InspectionTests.test_checkpoint_requires_all_expected_shots_and_labels) ... ok
+test_partial_cpu_file_cannot_define_its_own_completion (test_inspection.InspectionTests.test_partial_cpu_file_cannot_define_its_own_completion) ... ok
+test_quota_uses_exact_budget (test_inspection.InspectionTests.test_quota_uses_exact_budget) ... ok
+test_ties_are_resolved_by_row_id (test_inspection.InspectionTests.test_ties_are_resolved_by_row_id) ... ok
+test_within_segment_selection_uses_same_total_budget (test_inspection.InspectionTests.test_within_segment_selection_uses_same_total_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.013s
+
+OK
+  [주의] XGB: 평가 설계와 일치하는 완성된 분할 1/4개 → 이번 계산에서 제외
