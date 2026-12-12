@@ -271,5 +271,4 @@ python -m unittest discover -s code/tests -v
 - Park와 Youm, 다이캐스팅 공정 데이터 기반 품질 예측 연구, Scientific Reports, 2023.
 - Roberts 등, 구조적 의존성을 고려한 교차검증 연구, Ecography, 2017.
 - [KAMP 데이터 제공 포털](https://www.kamp-ai.kr/)
-- [동일 데이터의 공개 분석 사례](https://github.com/JoshuaKim757/defect-prediction-die-casting)
 - [Prior Labs TabPFN-3.5 기술 보고서](https://priorlabs.ai/technical-reports/tabpfn-3-5)
